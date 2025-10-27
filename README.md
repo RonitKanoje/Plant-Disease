@@ -24,9 +24,9 @@ This project uses the **color** version with **38 classes**, including:
 
 ---
 
-## ⚙️ Installation
 
-### 1️⃣ Clone the repository
+### Clone the repository
 ```bash
-git clone https://github.com/<your-username>/plant-disease-classification.git
+git clone https://github.com/<RonitKanoje>/plant-disease-classification.git
 cd plant-disease-classification
+
